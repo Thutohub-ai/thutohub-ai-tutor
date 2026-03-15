@@ -31,7 +31,7 @@ Workflow
 Technology Stack
 This project integrates several technologies:
 Frontend
-•	Progressive Web App (PWA)
+•	Flutter 
 Backend
 •	Python
 •	FastAPI
